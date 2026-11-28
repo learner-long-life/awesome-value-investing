@@ -336,6 +336,7 @@ In-person and online events to learn and practice value investing by meeting and
 * [Dataroma](https://dataroma.com)
 * [Hedgefollow](https://hedgefollow.com)
 * [Compounder](https://thecompounder.fyi)
+* [RetailVest](https://www.retailvest.com/stocks/13f-report) - Free 13F portfolios and quarterly moves of about 250 well-known investors, with consensus holdings, 13D/13G stakes and Form 4 insider trades; each figure links to its SEC filing
 
 
 ### Education & Principles
