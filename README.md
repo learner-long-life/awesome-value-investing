@@ -27,6 +27,10 @@ Inspired by [awesome-machine-learning](https://github.com/josephmisiti/awesome-m
   * 8-question behavioral finance self-assessment
   * Reveals whether you hold a stock on logic or emotional attachment (sunk cost, loss aversion, etc.)
 
+* [TacTic500](https://tactic500.com)
+  * Free daily S&P 500 stock-picking game
+  * Pick 5-10 stocks, call Buy or Sell before the opening bell, graded open to close
+
 ## Where Do I Start
 
 For a complete beginner who wants to understand successful investing basics, starting 
