@@ -27,6 +27,10 @@ Inspired by [awesome-machine-learning](https://github.com/josephmisiti/awesome-m
   * 8-question behavioral finance self-assessment
   * Reveals whether you hold a stock on logic or emotional attachment (sunk cost, loss aversion, etc.)
 
+[AI K-Stock Data](https://aikstockdata.com)
+  * Free Korean equities data (KOSPI/KOSDAQ/KONEX) with T+1 confirmed closes, DART disclosure timestamps and quarterly earnings
+  * API/CSV and a remote MCP server for AI assistants, no API key or signup; end-of-day data, not real-time
+
 ## Where Do I Start
 
 For a complete beginner who wants to understand successful investing basics, starting 
